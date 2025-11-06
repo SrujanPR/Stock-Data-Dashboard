@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Stock Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Stock Data Dashboard</h1>
+
+    <form id="stock-form">
+      <input type="text" name="symbol" placeholder="TSLA, AAPL, MSFT" required />
+      <button type="submit">Fetch Historical Data</button>
+    </form>
+
+    <div id="notice" class="notice"></div>
+
+    <div id="cards" class="cards"></div>
+
+    <div class="exports">
+      <h2>Exports</h2>
+      <div class="export-row">
+        <a class="btn" href="/export/json">Download JSON</a>
+        <a class="btn" href="/export/csv">Download CSV</a>
+        <a class="btn" href="/export/xlsx">Download Excel</a>
+        <a class="btn secondary" href="/report/pdf">Download PDF Report</a>
+      </div>
+      <p class="hint">Exports include all symbols and their full history currently in the database.</p>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
