@@ -98,16 +98,16 @@ The webapp will open and you can use this
 
 ## 💡 Future Imporvements
 
-**Indicators:** SMA/EMA/RSI/MACD overlays on charts
-**Custom periods:** 1mo / 3mo / 1y / 5y / YTD / max
-**Comparisons:** Plot multiple symbols on the same chart
-**Auth + Profiles:** Save favorite watchlists
-**Alerts:** Email/Telegram when price crosses threshold or MA crossover
-**Scheduler:** Background refresh every N hours (APScheduler or Celery + Redis)
-**Alternative data providers:** Polygon, Finnhub, TwelveData (API keys), Alpha Vantage (premium time-series)
-**Deployment:** Dockerfile + docker-compose, or one-click on Render/Railway/Fly.io
-**Testing:** Pytest for routes and analytics correctness
-**Accessibility & i18n:** Better keyboard nav, translation
+- **Indicators:** SMA/EMA/RSI/MACD overlays on charts
+- **Custom periods:** 1mo / 3mo / 1y / 5y / YTD / max
+- **Comparisons:** Plot multiple symbols on the same chart
+- **Auth + Profiles:** Save favorite watchlists
+- **Alerts:** Email/Telegram when price crosses threshold or MA crossover
+- **Scheduler:** Background refresh every N hours (APScheduler or Celery + Redis)
+- **Alternative data providers:** Polygon, Finnhub, TwelveData (API keys), Alpha Vantage (premium time-series)
+- **Deployment:** Dockerfile + docker-compose, or one-click on Render/Railway/Fly.io
+- **Testing:** Pytest for routes and analytics correctness
+- **Accessibility & i18n:** Better keyboard nav, translation
 
 ---
 
